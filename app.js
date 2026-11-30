@@ -1,4 +1,7 @@
+//Introdução ao JavaScript PARTE -1
+
 console.log("JavaScript funcionando!");
+
 /*
 console.log("Primeira mensagem.");
 console.log("Segunda menssagem.");
@@ -199,7 +202,6 @@ console.log("Tipo da quantidade: " + typeof quantidade);
 console.log("Total: R$ " + total);
 
 alert(`Olá ${nome}, levando ${quantidade} ${produto}, o total é R$ ${total}`);
-*/
 
 // Converter nao é validar
 
@@ -213,3 +215,136 @@ console.log(Number("1.5")); // 1.5 number
 console.log(Number("-2")); // -2 number
 
 console.log(typeof NaN); // number
+
+
+
+//Introdução ao JavaScript PARTE -2
+
+const quantidade =3;
+const estoque = 5;
+const podeComprar = quantidade <= estoque;
+console.log(podeComprar);
+console.log(typeof podeComprar);
+
+console.log("-------------------------")
+
+const numero = 2;
+const letras = "2";
+console.log(typeof numero);
+console.log(typeof letras);
+console.log(numero == letras); // 2 texto 2 numero mesmo valor 
+console.log(numero === letras); // tipo diferentes
+
+console.log("-------------------------")
+
+const quantidade = 5;
+console.log(quantidade > 5); // false nao é maior
+console.log(quantidade < 5); // false nao é menor
+console.log(quantidade >= 5); // true não é maior mas é igual
+console.log(quantidade <= 5); // true não menor mas é igual
+console.log("10" < "2"); // true
+console.log(10 < 2); // false 10 é maior que 2
+
+console.log("-------------------------")
+
+
+// Estrutura condicional if
+
+const estoque = 5;
+const quantidade = 3;
+if(quantidade >= estoque){
+    console.log("Há unidades suficientes.");
+}
+console.log("Consulta encerrada");
+
+console.log("-------------------------")
+
+// Estrutura condicional if e else
+
+const estoque = 5;
+const quantidade = 3;
+if(quantidade >= estoque){
+    console.log("Há unidades suficientes.");
+}else{
+    console.log("Estoque insuficiente!")
+}
+console.log("Consulta encerrada");
+
+console.log("-------------------------")
+
+
+// Estrutura condicional else if
+
+const quantidade = 8;
+let desconto = 0;
+
+if (quantidade >= 15){
+    desconto = 0.15;
+}else if(quantidade >= 10){
+    desconto = 0.10;
+}else{
+    desconto = 0;
+}
+console.log(desconto);
+console.log("Desconto: " + desconto * 100 + "%");
+console.log(`Desconto: ${desconto*100}%`);
+
+
+
+// Escopo das variáveis
+
+const preco = 50; // const global
+let total = preco; // variavel global
+
+
+if (preco >= 50){
+    const desconto = 5; // constante ou variavel local
+    total = preco - desconto;
+    console.log(`Desconto: ${desconto}`);
+}
+console.log(`Total:${total}`);
+console.log(`Preço: ${preco}`);
+console.log(`Desconto: ${desconto}`);// Error devido a ser declarada somente na condicional
+
+
+
+// Operadores Lógiocos  E(&&) OU(||) e (!)Negação
+// Operador && e Negação
+
+const quantidade = 3;
+const estoque = 5;
+
+const aceita = quantidade > 0 && quantidade <= estoque;
+console.log(quantidade);
+console.log(estoque);
+console.log(aceita);
+console.log(!aceita); // Negação da resposta
+
+
+
+// Operador OU
+// teste com usuario respondendo como string(padrão)
+
+const opcao = prompt("escolha 1 = mouse ou 2 = teclado:");
+if (opcao === "1" || opcao === "2"){
+    alert("Opção aceita.");
+}else{
+    alert("Opção não aceita.")
+}
+console.log(opcao);
+console.log(typeof opcao);
+
+//Convertido com Number para aceitar Numeros
+
+let opcao = prompt("escolha 1 = mouse ou 2 = teclado:");
+opcao = Number(opcao);
+if (opcao === 1 || opcao === 2){
+    alert("Opção aceita.");
+}else{
+    alert("Opção não aceita.")
+}
+console.log(opcao);
+console.log(typeof opcao);
+
+*/
+
