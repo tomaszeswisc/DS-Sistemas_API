@@ -346,5 +346,78 @@ if (opcao === 1 || opcao === 2){
 console.log(opcao);
 console.log(typeof opcao);
 
+
+
+// Metodo trim() - remove espaços
+
+const resposta = prompt("Digite seu nome:");
+if (resposta === null || resposta.trim()=== ""){
+    alert("Nenhum nome foi informado!");
+}else{
+    alert("Olá " + resposta.trim() + "!");
+}
+
+
+
+
+
+//NaN - Not a Neumber
+//infinity - Valor númerico infinito
+
+// Teste de verificação
+
+
+const valor = Number("abc");
+console.log(typeof valor); //number
+console.log(valor); // NaN
+console.log(Number.isNaN(valor)); // true
+console.log(Number.isFinite(valor)); //falso
+console.log(Number.isInteger(3)); // true
+console.log(Number.isInteger(2.5)); // false
+console.log(Number.isInteger(-2)); // true
+console.log(Number.isInteger("3")); // false
+
+
+
+// Teste de verificação com validação de usuario
+
+const resposta = prompt("Informe uma quantidade inteira:");
+if(resposta === null){
+    alert("Operação cancelada.")
+}else if(resposta.trim() === ""){
+    alert("Informe uma quantidade!")
+}else{
+    const quantidade = Number(resposta);
+    if (Number.isNaN(quantidade)){
+        alert("Digite um numero válido!");
+    }else if (!Number.isFinite(quantidade)){
+        alert("O número precisa ser finito!");
+    }else if(!Number.isInteger(quantidade) || quantidade <= 0){
+        alert("Informe um número inteiro e positivo!");
+    }else{
+        alert("Quantidade aceita: " + quantidade);
+    }
+}
+
 */
+// Validar um preço
+
+
+const resposta = prompt("Preço unitário (ex: 19.90):");
+if(resposta === null){
+    alert("Operação Cancelada!");
+} else if(resposta.trim() === ""){
+    alert("Informe um preço válido!");
+}else{
+    const preco = Number(resposta);
+    if(!Number.isFinite(preco) || preco <= 0){
+        alert("Informe um preço positivo com ponto decimal!");
+    }else{
+        alert("Preço aceito: R$ " + preco);
+    }
+}
+
+
+
+
 
