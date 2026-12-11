@@ -399,7 +399,7 @@ if(resposta === null){
     }
 }
 
-*/
+
 // Validar um preço
 
 
@@ -417,7 +417,7 @@ if(resposta === null){
     }
 }
 
-
+*/
 
 
 
